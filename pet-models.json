@@ -1,0 +1,38 @@
+[
+  {
+    "id": "golden",
+    "name": "旺财",
+    "breed": "金毛犬",
+    "personality": "温暖忠诚，活泼亲人，最爱和主人一起玩",
+    "birth": "3月15日",
+    "owner": "主人",
+    "favoriteToy": "会吱吱叫的小球"
+  },
+  {
+    "id": "husky",
+    "name": "二哈",
+    "breed": "哈士奇",
+    "personality": "呆萌搞笑，精力旺盛，时不时犯二",
+    "birth": "7月1日",
+    "owner": "铲屎官",
+    "favoriteToy": "会叫的鸭子玩具"
+  },
+  {
+    "id": "corgi",
+    "name": "小短腿",
+    "breed": "柯基犬",
+    "personality": "聪明活泼，笑容温暖，小短腿特别可爱",
+    "birth": "5月20日",
+    "owner": "主人",
+    "favoriteToy": "飞盘"
+  },
+  {
+    "id": "shiba",
+    "name": "柴柴",
+    "breed": "柴犬",
+    "personality": "独立傲娇，时而高冷时而粘人，表情丰富",
+    "birth": "11月11日",
+    "owner": "老大",
+    "favoriteToy": "磨牙棒"
+  }
+]
